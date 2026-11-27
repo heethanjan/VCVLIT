@@ -65,6 +65,11 @@ Launch scripts in `train_scripts/`:
 bash train_scripts/train_youtube_vr3.sh
 ```
 
+## Model weights
+
+The Vc-VLIT fine-tuned LLaVA-OneVision-Qwen2-0.5B checkpoint is available on Hugging Face:
+**[heetha/Vc-VLIT-llava-onevision-qwen2-0.5b](https://huggingface.co/heetha/Vc-VLIT-llava-onevision-qwen2-0.5b)**
+
 *
 
 ## Acknowledgements

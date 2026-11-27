@@ -75,6 +75,5 @@ The Vc-VLIT fine-tuned LLaVA-OneVision-Qwen2-0.5B checkpoint is available on Hug
 
 This code builds on [LLaVA-NeXT / LLaVA-OneVision](https://github.com/LLaVA-VL/LLaVA-NeXT). See `LICENSE` for license terms.
 
-## Citation
 
 
